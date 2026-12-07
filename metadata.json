@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "Turn Vague Requests into Clear Project Briefs. AI-powered requirement analysis, vague word detection, smart client questions, and structured project brief generation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
